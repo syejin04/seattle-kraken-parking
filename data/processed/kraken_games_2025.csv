@@ -1,0 +1,82 @@
+date,season,is_home,opponent,attendance,result,ot
+2025-01-02,2024-25,True,Vancouver Canucks,17151,L,SO
+2025-01-04,2024-25,True,Edmonton Oilers,17151,L,
+2025-01-06,2024-25,True,New Jersey Devils,17151,L,
+2025-01-09,2024-25,False,Columbus Blue Jackets,15497,L,
+2025-01-11,2024-25,False,Buffalo Sabres,16759,W,
+2025-01-12,2024-25,False,Detroit Red Wings,19515,L,
+2025-01-14,2024-25,False,Pittsburgh Penguins,16314,W,
+2025-01-16,2024-25,False,Winnipeg Jets,13959,L,
+2025-01-18,2024-25,True,Los Angeles Kings,17151,W,
+2025-01-20,2024-25,True,Buffalo Sabres,17151,W,
+2025-01-23,2024-25,True,Washington Capitals,17151,L,
+2025-01-25,2024-25,True,Pittsburgh Penguins,17151,W,
+2025-01-27,2024-25,False,Edmonton Oilers,18347,L,
+2025-01-28,2024-25,True,Anaheim Ducks,17151,L,
+2025-01-30,2024-25,True,San Jose Sharks,17151,W,
+2025-02-02,2024-25,True,Calgary Flames,17151,L,
+2025-02-04,2024-25,True,Detroit Red Wings,17151,L,SO
+2025-02-06,2024-25,True,Toronto Maple Leafs,17151,L,
+2025-02-08,2024-25,False,Calgary Flames,17795,W,OT
+2025-02-22,2024-25,False,Florida Panthers,19628,W,
+2025-02-23,2024-25,False,Tampa Bay Lightning,19092,L,
+2025-02-25,2024-25,False,St. Louis Blues,18096,L,
+2025-03-01,2024-25,True,Vancouver Canucks,17151,W,
+2025-03-04,2024-25,True,Minnesota Wild,17151,L,
+2025-03-06,2024-25,False,Nashville Predators,17159,L,
+2025-03-08,2024-25,False,Philadelphia Flyers,19264,W,
+2025-03-09,2024-25,False,Washington Capitals,18573,L,
+2025-03-12,2024-25,True,Montreal Canadiens,17151,W,OT
+2025-03-14,2024-25,True,Utah Hockey Club,17151,W,
+2025-03-16,2024-25,True,Winnipeg Jets,17151,L,OT
+2025-03-18,2024-25,False,Chicago Blackhawks,18505,W,
+2025-03-19,2024-25,False,Minnesota Wild,17579,L,
+2025-03-22,2024-25,False,Edmonton Oilers,18347,L,
+2025-03-25,2024-25,False,Calgary Flames,14955,L,OT
+2025-03-27,2024-25,True,Edmonton Oilers,17151,W,
+2025-03-29,2024-25,True,Dallas Stars,17151,L,
+2025-03-31,2024-25,True,Dallas Stars,17151,L,
+2025-04-02,2024-25,False,Vancouver Canucks,18914,W,
+2025-04-05,2024-25,False,San Jose Sharks,17435,W,
+2025-04-07,2024-25,False,Los Angeles Kings,16655,W,
+2025-04-08,2024-25,False,Utah Hockey Club,11131,L,
+2025-04-10,2024-25,False,Vegas Golden Knights,17971,L,
+2025-04-12,2024-25,True,St. Louis Blues,17151,W,SO
+2025-04-15,2024-25,True,Los Angeles Kings,17151,L,
+2025-10-09,2025-26,True,Anaheim Ducks,17151,W,
+2025-10-11,2025-26,True,Vegas Golden Knights,17151,W,OT
+2025-10-14,2025-26,False,Montreal Canadiens,20962,L,OT
+2025-10-16,2025-26,False,Ottawa Senators,15736,L,SO
+2025-10-18,2025-26,False,Toronto Maple Leafs,18589,W,OT
+2025-10-20,2025-26,False,Philadelphia Flyers,16099,L,
+2025-10-21,2025-26,False,Washington Capitals,16578,L,
+2025-10-23,2025-26,False,Winnipeg Jets,13690,W,
+2025-10-25,2025-26,True,Edmonton Oilers,17151,W,
+2025-10-28,2025-26,True,Montreal Canadiens,17151,L,OT
+2025-11-01,2025-26,True,New York Rangers,17151,L,OT
+2025-11-03,2025-26,True,Chicago Blackhawks,17151,W,
+2025-11-05,2025-26,True,San Jose Sharks,17151,L,
+2025-11-08,2025-26,False,St. Louis Blues,18096,W,OT
+2025-11-09,2025-26,False,Dallas Stars,18532,L,
+2025-11-11,2025-26,True,Columbus Blue Jackets,17151,L,SO
+2025-11-13,2025-26,True,Winnipeg Jets,17151,W,
+2025-11-15,2025-26,True,San Jose Sharks,17151,W,
+2025-11-18,2025-26,False,Detroit Red Wings,19515,L,
+2025-11-20,2025-26,False,Chicago Blackhawks,18170,W,
+2025-11-22,2025-26,False,Pittsburgh Penguins,17783,W,OT
+2025-11-23,2025-26,False,New York Islanders,17255,L,SO
+2025-11-26,2025-26,True,Dallas Stars,17151,L,
+2025-11-29,2025-26,True,Edmonton Oilers,17151,L,
+2025-12-04,2025-26,False,Edmonton Oilers,17496,L,
+2025-12-06,2025-26,True,Detroit Red Wings,17151,L,
+2025-12-08,2025-26,True,Minnesota Wild,17151,L,
+2025-12-10,2025-26,True,Los Angeles Kings,17151,W,OT
+2025-12-12,2025-26,False,Utah Mammoth,12478,L,
+2025-12-14,2025-26,True,Buffalo Sabres,17151,L,
+2025-12-16,2025-26,True,Colorado Avalanche,17151,L,
+2025-12-18,2025-26,False,Calgary Flames,17449,L,
+2025-12-20,2025-26,False,San Jose Sharks,17435,W,
+2025-12-22,2025-26,False,Anaheim Ducks,16214,W,
+2025-12-23,2025-26,False,Los Angeles Kings,18143,W,
+2025-12-28,2025-26,True,Philadelphia Flyers,17151,W,
+2025-12-29,2025-26,True,Vancouver Canucks,17151,L,SO

@@ -1,0 +1,366 @@
+date,weekday,weekday_name,month,season,in_season,is_home_game,is_away_game,opponent,attendance,is_holiday,other_cpa_event,expected_event_rate,paid_parking_normally,exclude_reason,comparison_group
+2025-01-01,2,Wednesday,1,2024-25,True,False,False,,,True,False,False,True,holiday,exclude
+2025-01-02,3,Thursday,1,2024-25,True,True,False,Vancouver Canucks,17151.0,False,False,True,True,,home_game
+2025-01-03,4,Friday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-04,5,Saturday,1,2024-25,True,True,False,Edmonton Oilers,17151.0,False,False,True,True,,home_game
+2025-01-05,6,Sunday,1,2024-25,True,False,False,,,False,True,True,False,other_cpa_event,exclude
+2025-01-06,0,Monday,1,2024-25,True,True,False,New Jersey Devils,17151.0,False,False,True,True,,home_game
+2025-01-07,1,Tuesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-08,2,Wednesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-09,3,Thursday,1,2024-25,True,False,True,,,False,False,False,True,,control
+2025-01-10,4,Friday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-11,5,Saturday,1,2024-25,True,False,True,,,False,False,False,True,,control
+2025-01-12,6,Sunday,1,2024-25,True,False,True,,,False,False,False,False,,control
+2025-01-13,0,Monday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-14,1,Tuesday,1,2024-25,True,False,True,,,False,False,False,True,,control
+2025-01-15,2,Wednesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-16,3,Thursday,1,2024-25,True,False,True,,,False,False,False,True,,control
+2025-01-17,4,Friday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-18,5,Saturday,1,2024-25,True,True,False,Los Angeles Kings,17151.0,False,False,True,True,,home_game
+2025-01-19,6,Sunday,1,2024-25,True,False,False,,,False,False,False,False,,control
+2025-01-20,0,Monday,1,2024-25,True,True,False,Buffalo Sabres,17151.0,True,False,True,True,holiday,exclude
+2025-01-21,1,Tuesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-22,2,Wednesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-23,3,Thursday,1,2024-25,True,True,False,Washington Capitals,17151.0,False,False,True,True,,home_game
+2025-01-24,4,Friday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-25,5,Saturday,1,2024-25,True,True,False,Pittsburgh Penguins,17151.0,False,False,True,True,,home_game
+2025-01-26,6,Sunday,1,2024-25,True,False,False,,,False,False,False,False,,control
+2025-01-27,0,Monday,1,2024-25,True,False,True,,,False,False,False,True,,control
+2025-01-28,1,Tuesday,1,2024-25,True,True,False,Anaheim Ducks,17151.0,False,False,True,True,,home_game
+2025-01-29,2,Wednesday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-01-30,3,Thursday,1,2024-25,True,True,False,San Jose Sharks,17151.0,False,False,True,True,,home_game
+2025-01-31,4,Friday,1,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-01,5,Saturday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-02,6,Sunday,2,2024-25,True,True,False,Calgary Flames,17151.0,False,False,True,False,,home_game
+2025-02-03,0,Monday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-04,1,Tuesday,2,2024-25,True,True,False,Detroit Red Wings,17151.0,False,False,True,True,,home_game
+2025-02-05,2,Wednesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-06,3,Thursday,2,2024-25,True,True,False,Toronto Maple Leafs,17151.0,False,False,True,True,,home_game
+2025-02-07,4,Friday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-08,5,Saturday,2,2024-25,True,False,True,,,False,False,False,True,,control
+2025-02-09,6,Sunday,2,2024-25,True,False,False,,,False,False,False,False,,control
+2025-02-10,0,Monday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-11,1,Tuesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-12,2,Wednesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-13,3,Thursday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-14,4,Friday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-15,5,Saturday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-16,6,Sunday,2,2024-25,True,False,False,,,False,True,True,False,other_cpa_event,exclude
+2025-02-17,0,Monday,2,2024-25,True,False,False,,,True,False,False,True,holiday,exclude
+2025-02-18,1,Tuesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-19,2,Wednesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-20,3,Thursday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-21,4,Friday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-22,5,Saturday,2,2024-25,True,False,True,,,False,False,False,True,,control
+2025-02-23,6,Sunday,2,2024-25,True,False,True,,,False,False,False,False,,control
+2025-02-24,0,Monday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-25,1,Tuesday,2,2024-25,True,False,True,,,False,False,False,True,,control
+2025-02-26,2,Wednesday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-02-27,3,Thursday,2,2024-25,True,False,False,,,False,True,True,True,other_cpa_event,exclude
+2025-02-28,4,Friday,2,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-01,5,Saturday,3,2024-25,True,True,False,Vancouver Canucks,17151.0,False,False,True,True,,home_game
+2025-03-02,6,Sunday,3,2024-25,True,False,False,,,False,False,False,False,,control
+2025-03-03,0,Monday,3,2024-25,True,False,False,,,False,True,True,True,other_cpa_event,exclude
+2025-03-04,1,Tuesday,3,2024-25,True,True,False,Minnesota Wild,17151.0,False,False,True,True,,home_game
+2025-03-05,2,Wednesday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-06,3,Thursday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-07,4,Friday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-08,5,Saturday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-09,6,Sunday,3,2024-25,True,False,True,,,False,False,False,False,,control
+2025-03-10,0,Monday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-11,1,Tuesday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-12,2,Wednesday,3,2024-25,True,True,False,Montreal Canadiens,17151.0,False,False,True,True,,home_game
+2025-03-13,3,Thursday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-14,4,Friday,3,2024-25,True,True,False,Utah Hockey Club,17151.0,False,False,True,True,,home_game
+2025-03-15,5,Saturday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-16,6,Sunday,3,2024-25,True,True,False,Winnipeg Jets,17151.0,False,False,True,False,,home_game
+2025-03-17,0,Monday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-18,1,Tuesday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-19,2,Wednesday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-20,3,Thursday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-21,4,Friday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-22,5,Saturday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-23,6,Sunday,3,2024-25,True,False,False,,,False,False,False,False,,control
+2025-03-24,0,Monday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-25,1,Tuesday,3,2024-25,True,False,True,,,False,False,False,True,,control
+2025-03-26,2,Wednesday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-27,3,Thursday,3,2024-25,True,True,False,Edmonton Oilers,17151.0,False,False,True,True,,home_game
+2025-03-28,4,Friday,3,2024-25,True,False,False,,,False,False,False,True,,control
+2025-03-29,5,Saturday,3,2024-25,True,True,False,Dallas Stars,17151.0,False,False,True,True,,home_game
+2025-03-30,6,Sunday,3,2024-25,True,False,False,,,False,False,False,False,,control
+2025-03-31,0,Monday,3,2024-25,True,True,False,Dallas Stars,17151.0,False,False,True,True,,home_game
+2025-04-01,1,Tuesday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-02,2,Wednesday,4,2024-25,True,False,True,,,False,False,False,True,,control
+2025-04-03,3,Thursday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-04,4,Friday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-05,5,Saturday,4,2024-25,True,False,True,,,False,False,False,True,,control
+2025-04-06,6,Sunday,4,2024-25,True,False,False,,,False,False,False,False,,control
+2025-04-07,0,Monday,4,2024-25,True,False,True,,,False,False,False,True,,control
+2025-04-08,1,Tuesday,4,2024-25,True,False,True,,,False,False,False,True,,control
+2025-04-09,2,Wednesday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-10,3,Thursday,4,2024-25,True,False,True,,,False,False,False,True,,control
+2025-04-11,4,Friday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-12,5,Saturday,4,2024-25,True,True,False,St. Louis Blues,17151.0,False,False,True,True,,home_game
+2025-04-13,6,Sunday,4,2024-25,True,False,False,,,False,False,False,False,,control
+2025-04-14,0,Monday,4,2024-25,True,False,False,,,False,False,False,True,,control
+2025-04-15,1,Tuesday,4,2024-25,True,True,False,Los Angeles Kings,17151.0,False,False,True,True,,home_game
+2025-04-16,2,Wednesday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-17,3,Thursday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-18,4,Friday,4,,False,False,False,,,False,True,True,True,off_season;other_cpa_event,exclude
+2025-04-19,5,Saturday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-20,6,Sunday,4,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-04-21,0,Monday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-22,1,Tuesday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-23,2,Wednesday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-24,3,Thursday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-25,4,Friday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-26,5,Saturday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-27,6,Sunday,4,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-04-28,0,Monday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-29,1,Tuesday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-04-30,2,Wednesday,4,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-01,3,Thursday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-02,4,Friday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-03,5,Saturday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-04,6,Sunday,5,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-05-05,0,Monday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-06,1,Tuesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-07,2,Wednesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-08,3,Thursday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-09,4,Friday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-10,5,Saturday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-11,6,Sunday,5,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-05-12,0,Monday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-13,1,Tuesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-14,2,Wednesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-15,3,Thursday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-16,4,Friday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-17,5,Saturday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-18,6,Sunday,5,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-05-19,0,Monday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-20,1,Tuesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-21,2,Wednesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-22,3,Thursday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-23,4,Friday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-24,5,Saturday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-25,6,Sunday,5,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-05-26,0,Monday,5,,False,False,False,,,True,False,False,True,off_season;holiday,exclude
+2025-05-27,1,Tuesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-28,2,Wednesday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-29,3,Thursday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-30,4,Friday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-05-31,5,Saturday,5,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-01,6,Sunday,6,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-06-02,0,Monday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-03,1,Tuesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-04,2,Wednesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-05,3,Thursday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-06,4,Friday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-07,5,Saturday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-08,6,Sunday,6,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-06-09,0,Monday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-10,1,Tuesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-11,2,Wednesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-12,3,Thursday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-13,4,Friday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-14,5,Saturday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-15,6,Sunday,6,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-06-16,0,Monday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-17,1,Tuesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-18,2,Wednesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-19,3,Thursday,6,,False,False,False,,,True,False,False,True,off_season;holiday,exclude
+2025-06-20,4,Friday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-21,5,Saturday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-22,6,Sunday,6,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-06-23,0,Monday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-24,1,Tuesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-25,2,Wednesday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-26,3,Thursday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-27,4,Friday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-28,5,Saturday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-06-29,6,Sunday,6,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-06-30,0,Monday,6,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-01,1,Tuesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-02,2,Wednesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-03,3,Thursday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-04,4,Friday,7,,False,False,False,,,True,False,False,True,off_season;holiday,exclude
+2025-07-05,5,Saturday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-06,6,Sunday,7,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-07-07,0,Monday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-08,1,Tuesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-09,2,Wednesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-10,3,Thursday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-11,4,Friday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-12,5,Saturday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-13,6,Sunday,7,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-07-14,0,Monday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-15,1,Tuesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-16,2,Wednesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-17,3,Thursday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-18,4,Friday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-19,5,Saturday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-20,6,Sunday,7,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-07-21,0,Monday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-22,1,Tuesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-23,2,Wednesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-24,3,Thursday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-25,4,Friday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-26,5,Saturday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-27,6,Sunday,7,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-07-28,0,Monday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-29,1,Tuesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-30,2,Wednesday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-07-31,3,Thursday,7,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-01,4,Friday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-02,5,Saturday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-03,6,Sunday,8,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-08-04,0,Monday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-05,1,Tuesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-06,2,Wednesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-07,3,Thursday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-08,4,Friday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-09,5,Saturday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-10,6,Sunday,8,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-08-11,0,Monday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-12,1,Tuesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-13,2,Wednesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-14,3,Thursday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-15,4,Friday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-16,5,Saturday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-17,6,Sunday,8,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-08-18,0,Monday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-19,1,Tuesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-20,2,Wednesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-21,3,Thursday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-22,4,Friday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-23,5,Saturday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-24,6,Sunday,8,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-08-25,0,Monday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-26,1,Tuesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-27,2,Wednesday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-28,3,Thursday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-29,4,Friday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-30,5,Saturday,8,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-08-31,6,Sunday,8,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-09-01,0,Monday,9,,False,False,False,,,True,False,False,True,off_season;holiday,exclude
+2025-09-02,1,Tuesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-03,2,Wednesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-04,3,Thursday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-05,4,Friday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-06,5,Saturday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-07,6,Sunday,9,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-09-08,0,Monday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-09,1,Tuesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-10,2,Wednesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-11,3,Thursday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-12,4,Friday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-13,5,Saturday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-14,6,Sunday,9,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-09-15,0,Monday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-16,1,Tuesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-17,2,Wednesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-18,3,Thursday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-19,4,Friday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-20,5,Saturday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-21,6,Sunday,9,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-09-22,0,Monday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-23,1,Tuesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-24,2,Wednesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-25,3,Thursday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-26,4,Friday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-27,5,Saturday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-28,6,Sunday,9,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-09-29,0,Monday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-09-30,1,Tuesday,9,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-01,2,Wednesday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-02,3,Thursday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-03,4,Friday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-04,5,Saturday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-05,6,Sunday,10,,False,False,False,,,False,False,False,False,off_season,exclude
+2025-10-06,0,Monday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-07,1,Tuesday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-08,2,Wednesday,10,,False,False,False,,,False,False,False,True,off_season,exclude
+2025-10-09,3,Thursday,10,2025-26,True,True,False,Anaheim Ducks,17151.0,False,False,True,True,,home_game
+2025-10-10,4,Friday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-11,5,Saturday,10,2025-26,True,True,False,Vegas Golden Knights,17151.0,False,False,True,True,,home_game
+2025-10-12,6,Sunday,10,2025-26,True,False,False,,,False,False,False,False,,control
+2025-10-13,0,Monday,10,2025-26,True,False,False,,,True,False,False,True,holiday,exclude
+2025-10-14,1,Tuesday,10,2025-26,True,False,True,,,False,False,False,True,,control
+2025-10-15,2,Wednesday,10,2025-26,True,False,False,,,False,True,True,True,other_cpa_event,exclude
+2025-10-16,3,Thursday,10,2025-26,True,False,True,,,False,False,False,True,,control
+2025-10-17,4,Friday,10,2025-26,True,False,False,,,False,True,True,True,other_cpa_event,exclude
+2025-10-18,5,Saturday,10,2025-26,True,False,True,,,False,True,True,True,other_cpa_event,exclude
+2025-10-19,6,Sunday,10,2025-26,True,False,False,,,False,False,False,False,,control
+2025-10-20,0,Monday,10,2025-26,True,False,True,,,False,False,False,True,,control
+2025-10-21,1,Tuesday,10,2025-26,True,False,True,,,False,False,False,True,,control
+2025-10-22,2,Wednesday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-23,3,Thursday,10,2025-26,True,False,True,,,False,False,False,True,,control
+2025-10-24,4,Friday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-25,5,Saturday,10,2025-26,True,True,False,Edmonton Oilers,17151.0,False,False,True,True,,home_game
+2025-10-26,6,Sunday,10,2025-26,True,False,False,,,False,False,False,False,,control
+2025-10-27,0,Monday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-28,1,Tuesday,10,2025-26,True,True,False,Montreal Canadiens,17151.0,False,False,True,True,,home_game
+2025-10-29,2,Wednesday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-30,3,Thursday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-10-31,4,Friday,10,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-01,5,Saturday,11,2025-26,True,True,False,New York Rangers,17151.0,False,False,True,True,,home_game
+2025-11-02,6,Sunday,11,2025-26,True,False,False,,,False,False,False,False,,control
+2025-11-03,0,Monday,11,2025-26,True,True,False,Chicago Blackhawks,17151.0,False,False,True,True,,home_game
+2025-11-04,1,Tuesday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-05,2,Wednesday,11,2025-26,True,True,False,San Jose Sharks,17151.0,False,False,True,True,,home_game
+2025-11-06,3,Thursday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-07,4,Friday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-08,5,Saturday,11,2025-26,True,False,True,,,False,False,False,True,,control
+2025-11-09,6,Sunday,11,2025-26,True,False,True,,,False,False,False,False,,control
+2025-11-10,0,Monday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-11,1,Tuesday,11,2025-26,True,True,False,Columbus Blue Jackets,17151.0,True,False,True,True,holiday,exclude
+2025-11-12,2,Wednesday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-13,3,Thursday,11,2025-26,True,True,False,Winnipeg Jets,17151.0,False,False,True,True,,home_game
+2025-11-14,4,Friday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-15,5,Saturday,11,2025-26,True,True,False,San Jose Sharks,17151.0,False,False,True,True,,home_game
+2025-11-16,6,Sunday,11,2025-26,True,False,False,,,False,False,False,False,,control
+2025-11-17,0,Monday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-18,1,Tuesday,11,2025-26,True,False,True,,,False,False,False,True,,control
+2025-11-19,2,Wednesday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-20,3,Thursday,11,2025-26,True,False,True,,,False,False,False,True,,control
+2025-11-21,4,Friday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-22,5,Saturday,11,2025-26,True,False,True,,,False,False,False,True,,control
+2025-11-23,6,Sunday,11,2025-26,True,False,True,,,False,False,False,False,,control
+2025-11-24,0,Monday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-25,1,Tuesday,11,2025-26,True,False,False,,,False,False,False,True,,control
+2025-11-26,2,Wednesday,11,2025-26,True,True,False,Dallas Stars,17151.0,False,False,True,True,,home_game
+2025-11-27,3,Thursday,11,2025-26,True,False,False,,,True,False,False,True,holiday,exclude
+2025-11-28,4,Friday,11,2025-26,True,False,False,,,False,True,True,True,other_cpa_event,exclude
+2025-11-29,5,Saturday,11,2025-26,True,True,False,Edmonton Oilers,17151.0,False,False,True,True,,home_game
+2025-11-30,6,Sunday,11,2025-26,True,False,False,,,False,False,False,False,,control
+2025-12-01,0,Monday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-02,1,Tuesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-03,2,Wednesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-04,3,Thursday,12,2025-26,True,False,True,,,False,False,False,True,,control
+2025-12-05,4,Friday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-06,5,Saturday,12,2025-26,True,True,False,Detroit Red Wings,17151.0,False,False,True,True,,home_game
+2025-12-07,6,Sunday,12,2025-26,True,False,False,,,False,False,False,False,,control
+2025-12-08,0,Monday,12,2025-26,True,True,False,Minnesota Wild,17151.0,False,False,True,True,,home_game
+2025-12-09,1,Tuesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-10,2,Wednesday,12,2025-26,True,True,False,Los Angeles Kings,17151.0,False,False,True,True,,home_game
+2025-12-11,3,Thursday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-12,4,Friday,12,2025-26,True,False,True,,,False,False,False,True,,control
+2025-12-13,5,Saturday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-14,6,Sunday,12,2025-26,True,True,False,Buffalo Sabres,17151.0,False,False,True,False,,home_game
+2025-12-15,0,Monday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-16,1,Tuesday,12,2025-26,True,True,False,Colorado Avalanche,17151.0,False,False,True,True,,home_game
+2025-12-17,2,Wednesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-18,3,Thursday,12,2025-26,True,False,True,,,False,False,False,True,,control
+2025-12-19,4,Friday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-20,5,Saturday,12,2025-26,True,False,True,,,False,False,False,True,,control
+2025-12-21,6,Sunday,12,2025-26,True,False,False,,,False,True,True,False,other_cpa_event,exclude
+2025-12-22,0,Monday,12,2025-26,True,False,True,,,False,False,False,True,,control
+2025-12-23,1,Tuesday,12,2025-26,True,False,True,,,False,True,True,True,other_cpa_event,exclude
+2025-12-24,2,Wednesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-25,3,Thursday,12,2025-26,True,False,False,,,True,False,False,True,holiday,exclude
+2025-12-26,4,Friday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-27,5,Saturday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-28,6,Sunday,12,2025-26,True,True,False,Philadelphia Flyers,17151.0,False,False,True,False,,home_game
+2025-12-29,0,Monday,12,2025-26,True,True,False,Vancouver Canucks,17151.0,False,False,True,True,,home_game
+2025-12-30,1,Tuesday,12,2025-26,True,False,False,,,False,False,False,True,,control
+2025-12-31,2,Wednesday,12,2025-26,True,False,False,,,False,False,False,True,,control
